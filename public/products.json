@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Ноутбук StudyBook 14",
+    "category": "computers",
+    "categoryName": "Компьютеры",
+    "price": 44990,
+    "discountPercent": 5,
+    "rating": 4.7,
+    "isAvailable": true,
+    "icon": "💻",
+    "description": "Ноутбук для учёбы и повседневных задач. Лёгкий корпус и экран 14 дюймов."
+  },
+  {
+    "id": 2,
+    "title": "Наушники SoundWave",
+    "category": "audio",
+    "categoryName": "Аудио",
+    "price": 3990,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "isAvailable": true,
+    "icon": "🎧",
+    "description": "Беспроводные наушники для музыки, занятий и видеозвонков."
+  },
+  {
+    "id": 3,
+    "title": "Клавиатура KeyBoard Mini",
+    "category": "accessories",
+    "categoryName": "Аксессуары",
+    "price": 2490,
+    "discountPercent": 0,
+    "rating": 4.2,
+    "isAvailable": true,
+    "icon": "⌨️",
+    "description": "Компактная клавиатура для рабочего стола и домашнего компьютера."
+  },
+  {
+    "id": 4,
+    "title": "Колонка SoundCube",
+    "category": "audio",
+    "categoryName": "Аудио",
+    "price": 3290,
+    "discountPercent": 10,
+    "rating": 4.6,
+    "isAvailable": true,
+    "icon": "🔊",
+    "description": "Небольшая портативная колонка для дома и поездок."
+  },
+  {
+    "id": 5,
+    "title": "Ноутбук StudyBook 15",
+    "category": "computers",
+    "categoryName": "Компьютеры",
+    "price": 52990,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "icon": "💻",
+    "description": "Модель с увеличенным экраном для учёбы, работы с документами и фильмов."
+  },
+  {
+    "id": 6,
+    "title": "Мышь Office Mouse",
+    "category": "accessories",
+    "categoryName": "Аксессуары",
+    "price": 1290,
+    "discountPercent": 0,
+    "rating": 4.1,
+    "isAvailable": true,
+    "icon": "🖱️",
+    "description": "Проводная мышь для повседневной работы за компьютером."
+  },
+  {
+    "id": 7,
+    "title": "Гарнитура TalkSound",
+    "category": "audio",
+    "categoryName": "Аудио",
+    "price": 2790,
+    "discountPercent": 5,
+    "rating": 4.3,
+    "isAvailable": false,
+    "icon": "🎙️",
+    "description": "Гарнитура с микрофоном для видеосвязи и онлайн-занятий."
+  },
+  {
+    "id": 8,
+    "title": "Подставка для ноутбука",
+    "category": "accessories",
+    "categoryName": "Аксессуары",
+    "price": 1890,
+    "discountPercent": 0,
+    "rating": 4.0,
+    "isAvailable": true,
+    "icon": "📐",
+    "description": "Простая подставка для удобной организации рабочего места."
+  },
+  {
+    "id": 9,
+    "title": "Монитор StudyView 24",
+    "category": "computers",
+    "categoryName": "Компьютеры",
+    "price": 16990,
+    "discountPercent": 7,
+    "rating": 4.6,
+    "isAvailable": true,
+    "icon": "🖥️",
+    "description": "Монитор для занятий, работы и домашнего компьютера."
+  },
+  {
+    "id": 10,
+    "title": "Микрофон DeskMic",
+    "category": "audio",
+    "categoryName": "Аудио",
+    "price": 3490,
+    "discountPercent": 0,
+    "rating": 4.4,
+    "isAvailable": false,
+    "icon": "🎙️",
+    "description": "Настольный микрофон для записи голоса и видеозвонков."
+  }
+]
